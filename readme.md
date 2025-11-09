@@ -1,16 +1,3 @@
----
-
-# ✅ **🔥 GitHub Repository Description**
-
-```
-A simple Movie Recommendation App that fetches genres and movies from the TMDB API using pure JavaScript and XHR. Users can select a genre, view a random movie, and load the next movie instantly with the Next button. Clean UI, fast responses, and no frameworks required.
-```
-
----
-
-# ✅ **🔥 README.md (Clean & Professional)**
-
-````md
 # 🎬 Movie Recommendation App
 
 A simple and interactive web app that recommends movies based on the genre selected by the user.
